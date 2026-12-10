@@ -1,6 +1,6 @@
 {
   "name": "splash-helper-discord-bot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Discord.js bot to preview and test embed messages",
   "main": "src/index.js",
   "scripts": {
@@ -27,7 +27,9 @@
   },
   "homepage": "https://github.com/PeppieLangWaus/splash-helper-discord-bot#readme",
   "nodemonConfig": {
-    "ignore": ["data/*"]
+    "ignore": [
+      "data/*"
+    ]
   },
   "dependencies": {
     "discord.js": "^14.28.1",
