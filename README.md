@@ -48,7 +48,7 @@ once and reused, rather than re-created on every poll).
 
 ## Prerequisites
 
-- Node.js 18+
+- Node.js 24+
 - A Discord application with a bot user
 
 ## Setup

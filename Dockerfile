@@ -1,6 +1,8 @@
-FROM node:20-alpine
+FROM node:24-alpine
 
 WORKDIR /app
+
+RUN apk upgrade --no-cache
 
 # Install dependencies first so this layer is cached unless package*.json changes.
 COPY package.json package-lock.json ./
